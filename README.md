@@ -37,9 +37,10 @@ Access the live demo here: [**Demo Link**](https://huggingface.co/spaces/ak02090
 ---
 
 Screenshot
-Below is a screenshot of the EuroSAT Vision Transformer Land Use Classifier in action:
+Below are screenshots of the EuroSAT Vision Transformer Land Use Classifier in action:
 <img width="1366" height="768" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/d5871dae-5796-4238-81ae-7b40024156b8" />
-
+<img width="1366" height="768" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/4aeb0d27-22d4-450d-8596-1bf52a92a69b" />
+<img width="1366" height="768" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/86136717-a457-48cf-baaf-c49b490e9a97" />
 
 ---
 
